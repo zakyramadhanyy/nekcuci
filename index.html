@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nekcuci: self-laundry, cuci dan keringkan di satu tempat</title>
+  <meta name="description" content="Nekcuci adalah self-laundry dengan mesin cuci dan pengering siap pakai. Cari cabang terdekat, atau buka cabang Nekcuci di kota Anda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+  <link rel="preload" as="image" href="images/hero-1600.jpg" imagesrcset="images/hero-960.jpg 960w, images/hero-1600.jpg 1600w, images/hero-2400.jpg 2400w" imagesizes="(min-width: 90rem) 1312px, calc(100vw - 48px)">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Lewati ke konten</a>
+
+  <header class="nav" data-nav>
+    <div class="container nav__bar">
+      <a class="wordmark" href="#main" aria-label="Nekcuci, ke awal halaman">nekcuci</a>
+
+      <nav class="nav__links" aria-label="Utama">
+        <ul>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#cara">Cara mencuci</a></li>
+          <li><a href="#lokasi">Lokasi</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__end">
+        <a class="nav__partner" href="#kemitraan">Jadi mitra</a>
+        <a class="nav__find" href="#lokasi">Cari lokasi</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+          <span class="visually-hidden" data-menu-label>Buka menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="menu" id="menu" hidden>
+      <ul class="container">
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#cara">Cara mencuci</a></li>
+        <li><a href="#lokasi">Lokasi</a></li>
+        <li><a href="#kemitraan">Kemitraan</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero: one photograph, two doors -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__stage">
+          <figure class="hero__photo" data-slot="hero" data-alt="Interior cabang Nekcuci yang terang: mesin cuci dan pengering, meja lipat di tengah, lantai bersih">
+            <img src="images/hero-1600.jpg"
+                 srcset="images/hero-960.jpg 960w, images/hero-1600.jpg 1600w, images/hero-2400.jpg 2400w"
+                 sizes="(min-width: 90rem) 1312px, calc(100vw - 48px)"
+                 width="2400" height="1800" alt="" fetchpriority="high" decoding="async">
+          </figure>
+          <div class="hero__scrim" aria-hidden="true"></div>
+          <div class="hero__copy">
+            <h1 id="hero-title">Pakaian Anda tidak berpindah tangan.</h1>
+            <p class="lead">Cuci dan keringkan sendiri di Nekcuci, lalu bawa pulang hari itu juga.</p>
+          </div>
+        </div>
+
+        <div class="doors" role="group" aria-label="Pilih tujuan Anda">
+          <div class="doors__item">
+            <p class="doors__q">Mau mencuci hari ini?</p>
+            <a class="btn btn--primary" href="#lokasi">Cari lokasi terdekat</a>
+          </div>
+          <div class="doors__item">
+            <p class="doors__q">Ingin membuka cabang sendiri?</p>
+            <a class="btn btn--quiet" href="#kemitraan">Pelajari kemitraan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About: what self-laundry means here -->
+    <section class="about" id="tentang" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__text" data-reveal>
+          <h2 id="about-title">Self-laundry, bukan laundry titipan.</h2>
+          <p class="lead">Nekcuci adalah self-laundry: Anda yang mencuci, kami yang menyiapkan ruang dan mesinnya.</p>
+          <dl class="facts">
+            <div>
+              <dt>Tidak tercampur</dt>
+              <dd>Satu mesin untuk cucian Anda sendiri, bukan tumpukan bersama.</dd>
+            </div>
+            <div>
+              <dt>Selesai dalam satu kunjungan</dt>
+              <dd>Cuci dan keringkan di tempat, lalu langsung bawa pulang.</dd>
+            </div>
+            <div>
+              <dt>Anda yang mengatur</dt>
+              <dd>Pisahkan warna, pilih mesin, lipat dengan cara Anda.</dd>
+            </div>
+          </dl>
+        </div>
+        <figure class="photo about__photo" data-slot="about" data-alt="Cucian pelanggan berputar di dalam drum mesin cuci Nekcuci, dari dekat">
+          <img src="images/clothes-1600.jpg"
+               srcset="images/clothes-960.jpg 960w, images/clothes-1600.jpg 1600w"
+               sizes="(min-width: 60rem) 52vw, 100vw"
+               width="1600" height="1067" alt="" loading="lazy" decoding="async" style="object-position: 58% 50%">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. Services: the pair of machines -->
+    <section class="services" id="layanan" aria-labelledby="services-title">
+      <div class="container">
+        <div class="head-split" data-reveal>
+          <h2 id="services-title">Cuci di sini, kering di sini juga.</h2>
+          <p class="lead">Semua yang Anda perlukan untuk mencuci sampai kering, dalam satu ruangan.</p>
+        </div>
+        <figure class="photo services__row" data-slot="services" data-alt="Deretan mesin cuci dan pengering di cabang Nekcuci, satu ruangan yang terang">
+          <img src="images/row-1600.jpg"
+               srcset="images/row-960.jpg 960w, images/row-1600.jpg 1600w, images/row-2400.jpg 2400w"
+               sizes="(min-width: 90rem) 1312px, calc(100vw - 48px)"
+               width="2400" height="1351" alt="" loading="lazy" decoding="async" style="object-position: 50% 64%">
+        </figure>
+        <div class="pair">
+          <div class="pair__item">
+            <h3>Mesin cuci</h3>
+            <p>Untuk pakaian harian, handuk, dan seprai. Anda yang memilih kapan mulai.</p>
+          </div>
+          <div class="pair__item">
+            <h3>Mesin pengering</h3>
+            <p>Kering di tempat, tanpa menjemur dan tanpa menunggu cuaca.</p>
+          </div>
+          <a class="btn btn--quiet pair__cta" href="#lokasi">Cari cabang terdekat</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. How it works -->
+    <section class="steps" id="cara" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="steps__head" data-reveal>
+          <h2 id="steps-title">Datang bawa kotor, pulang bawa rapi.</h2>
+          <p class="lead">Pertama kali ke self-laundry? Begini alurnya.</p>
+          <figure class="photo steps__photo" data-slot="steps" data-alt="Handuk dan pakaian yang sudah dilipat rapi, siap dibawa pulang">
+            <img src="images/towels-1600.jpg"
+                 srcset="images/towels-960.jpg 960w, images/towels-1600.jpg 1600w"
+                 sizes="(min-width: 60rem) 36vw, 100vw"
+                 width="1600" height="900" alt="" loading="lazy" decoding="async" style="object-position: 50% 60%">
+          </figure>
+        </div>
+        <ol class="steps__list">
+          <li>
+            <h3>Datang ke cabang</h3>
+            <p>Bawa cucian ke <a href="#lokasi">cabang Nekcuci terdekat</a>.</p>
+          </li>
+          <li>
+            <h3>Cuci</h3>
+            <p>Masukkan pakaian ke mesin cuci yang kosong, lalu mulai.</p>
+          </li>
+          <li>
+            <h3>Keringkan</h3>
+            <p>Pindahkan cucian ke mesin pengering sampai kering.</p>
+          </li>
+          <li>
+            <h3>Lipat, bawa pulang</h3>
+            <p>Rapikan cucian, lalu pulang dengan pakaian siap pakai.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Locations: the end of the customer path -->
+    <section class="finder" id="lokasi" aria-labelledby="finder-title">
+      <div class="container finder__grid">
+        <div class="finder__head" data-reveal>
+          <h2 id="finder-title">Cari Nekcuci terdekat.</h2>
+          <p class="lead">Ketik kota atau kecamatan Anda untuk melihat cabang, alamat, dan jam buka.</p>
+        </div>
+
+        <div class="finder__panel">
+          <form class="search" data-endpoint="" data-search novalidate role="search">
+            <label for="city">Kota atau kecamatan</label>
+            <div class="search__row">
+              <input id="city" name="city" type="search" autocomplete="address-level2" placeholder="Contoh: Bandung" required aria-describedby="city-help">
+              <button class="btn btn--ink" type="submit">Cari cabang</button>
+            </div>
+            <p class="field-help" id="city-help"></p>
+          </form>
+
+          <div class="results" aria-live="polite" data-results>
+            <div class="results__state" data-state="empty">
+              <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <p class="results__title">Daftar cabang tampil di sini.</p>
+              <p>Mulai dengan nama kota, misalnya Bandung atau Surabaya.</p>
+            </div>
+            <div class="results__state" data-state="loading" hidden>
+              <span class="spinner keep-motion" aria-hidden="true"></span>
+              <p class="results__title">Mencari cabang…</p>
+            </div>
+            <div class="results__state" data-state="error" hidden>
+              <p class="results__title" data-error-title>Pencarian belum aktif.</p>
+              <p data-error-text>Daftar cabang belum terhubung ke halaman ini, jadi belum ada yang bisa ditampilkan.</p>
+            </div>
+            <ul class="results__list" data-state="list" hidden></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Franchise: its own band, its own form -->
+    <section class="partner" id="kemitraan" aria-labelledby="partner-title">
+      <div class="container partner__grid">
+        <div class="partner__text" data-reveal>
+          <h2 id="partner-title">Buka Nekcuci di kota Anda.</h2>
+          <p class="lead">Pelanggan mengurus cucian sendiri. Anda mengurus usaha sendiri, dengan merek Nekcuci.</p>
+
+          <h3 class="partner__sub">Yang kita bahas di pertemuan pertama</h3>
+          <ol class="topics">
+            <li>Lokasi dan luas ruang yang Anda incar</li>
+            <li>Jumlah mesin dan tata letak cabang</li>
+            <li>Skema kemitraan, biaya, dan jadwal buka</li>
+          </ol>
+          <figure class="photo partner__photo" data-slot="partner" data-alt="Cabang Nekcuci yang sudah beroperasi, deretan mesin dan ruang yang lapang">
+            <img src="images/store-1600.jpg"
+                 srcset="images/store-960.jpg 960w, images/store-1600.jpg 1600w"
+                 sizes="(min-width: 75rem) 45vw, 100vw"
+                 width="1600" height="1640" alt="" loading="lazy" decoding="async" style="object-position: 50% 62%">
+          </figure>
+        </div>
+
+        <form class="lead-form" id="hubungi-mitra" data-endpoint="" data-lead novalidate aria-labelledby="form-title">
+          <h3 id="form-title">Hubungi tim kemitraan</h3>
+
+          <div class="field">
+            <label for="lf-name">Nama lengkap</label>
+            <input id="lf-name" name="name" type="text" autocomplete="name" required>
+            <p class="field-help" id="lf-name-help"></p>
+          </div>
+          <div class="field">
+            <label for="lf-phone">Nomor WhatsApp</label>
+            <input id="lf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="[0-9+ ]{9,16}">
+            <p class="field-help" id="lf-phone-help"></p>
+          </div>
+          <div class="field">
+            <label for="lf-city">Kota rencana cabang</label>
+            <input id="lf-city" name="city" type="text" autocomplete="address-level2" required>
+            <p class="field-help" id="lf-city-help"></p>
+          </div>
+          <fieldset class="field seg">
+            <legend>Sudah punya tempat?</legend>
+            <div class="seg__row">
+              <input type="radio" name="place" id="lf-place-yes" value="sudah" required><label for="lf-place-yes">Sudah</label>
+              <input type="radio" name="place" id="lf-place-no" value="belum"><label for="lf-place-no">Belum</label>
+            </div>
+            <p class="field-help" id="lf-place-yes-help"></p>
+          </fieldset>
+
+          <button class="btn btn--primary lead-form__submit" type="submit">Kirim minat kemitraan</button>
+          <p class="form-status" aria-live="polite" data-status></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 7. Close: the two doors again -->
+    <section class="close" aria-labelledby="close-title">
+      <div class="container close__grid">
+        <h2 id="close-title">Mau mencuci, atau mau bermitra?</h2>
+        <div class="close__doors">
+          <a class="btn btn--ink" href="#lokasi">Cari lokasi terdekat</a>
+          <a class="btn btn--line" href="#hubungi-mitra">Hubungi tim kemitraan</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__mast">
+        <a class="wordmark wordmark--large" href="#main" aria-label="Nekcuci, ke awal halaman">nekcuci</a>
+        <p class="footer__about">Self-laundry dengan mesin cuci dan pengering siap pakai.</p>
+      </div>
+      <div class="footer__cols">
+        <nav aria-label="Pelanggan">
+          <p class="footer__label">Pelanggan</p>
+          <ul>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#cara">Cara mencuci</a></li>
+            <li><a href="#lokasi">Lokasi</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Mitra">
+          <p class="footer__label">Mitra</p>
+          <ul>
+            <li><a href="#kemitraan">Peluang kemitraan</a></li>
+            <li><a href="#hubungi-mitra">Hubungi tim kemitraan</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p class="footer__label">Kantor</p>
+          <p><span class="fill" data-fill="alamat-kontak">Alamat dan kontak menyusul</span></p>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <p>© 2026 Nekcuci</p>
+        <p class="footer__credits" data-credits>Foto sementara dari Wikimedia Commons, dipotong dan sebagian disamarkan: <a href="https://commons.wikimedia.org/wiki/File:Laundromat_in_korea.jpg">Sgroey</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Washing_Machine_Details_-_Flickr_-_dejankrsmanovic.jpg">Dejan Krsmanovic</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:A_row_of_Wascomat_WLD_20_and_45_lb_washers_at_Dulles_Park_Coin_Laundry.jpg">Baron Maddock</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:HSY-_Folded_Towels.jpg">HanSangYoon</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2024-09-17_14_17_47_Interior_of_the_New_Scrub_Board_Laundromat_Car_Wash_along_New_York_State_Route_22_in_Stephentown,_Rensselaer_County,_New_York.jpg">Famartin</a> (CC BY-SA 4.0).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    (() => {
+      const btn = document.querySelector('[data-menu-toggle]');
+      const menu = document.getElementById('menu');
+      const label = document.querySelector('[data-menu-label]');
+      const set = (open) => {
+        btn.setAttribute('aria-expanded', String(open));
+        menu.hidden = !open;
+        label.textContent = open ? 'Tutup menu' : 'Buka menu';
+      };
+      btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+      menu.addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { set(false); btn.focus(); }
+      });
+      matchMedia('(min-width: 60rem)').addEventListener('change', (m) => { if (m.matches) set(false); });
+    })();
+
+    // Branch search: empty, loading, error and list states. No endpoint yet, so it says so.
+    (() => {
+      const form = document.querySelector('[data-search]');
+      const input = form.querySelector('input');
+      const help = form.querySelector('.field-help');
+      const box = document.querySelector('[data-results]');
+      const show = (name) => box.querySelectorAll('[data-state]').forEach((el) => { el.hidden = el.dataset.state !== name; });
+      const fail = (title, text) => {
+        box.querySelector('[data-error-title]').textContent = title;
+        box.querySelector('[data-error-text]').textContent = text;
+        show('error');
+      };
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const q = input.value.trim();
+        if (!q) {
+          input.setAttribute('aria-invalid', 'true');
+          help.textContent = 'Tulis nama kota atau kecamatan dulu.';
+          input.focus();
+          return;
+        }
+        input.removeAttribute('aria-invalid');
+        help.textContent = '';
+        if (!form.dataset.endpoint) {
+          fail('Pencarian belum aktif.', 'Daftar cabang belum terhubung ke halaman ini, jadi belum ada yang bisa ditampilkan untuk “' + q + '”.');
+          return;
+        }
+        show('loading');
+        fetch(form.dataset.endpoint + '?q=' + encodeURIComponent(q))
+          .then((r) => (r.ok ? r.json() : Promise.reject()))
+          .then((rows) => {
+            const list = box.querySelector('[data-state="list"]');
+            list.replaceChildren();
+            if (!rows.length) { fail('Belum ada cabang di ' + q + '.', 'Coba kota terdekat lainnya.'); return; }
+            rows.forEach((b) => {
+              const li = document.createElement('li');
+              const name = document.createElement('p'); name.className = 'results__title'; name.textContent = b.name;
+              const addr = document.createElement('p'); addr.textContent = b.address;
+              li.append(name, addr);
+              list.append(li);
+            });
+            show('list');
+          })
+          .catch(() => fail('Pencarian gagal.', 'Periksa koneksi Anda, lalu coba lagi.'));
+      });
+    })();
+
+    // Franchise form: validates, and never claims a send that did not happen.
+    (() => {
+      const form = document.querySelector('[data-lead]');
+      const status = form.querySelector('[data-status]');
+      const submit = form.querySelector('button[type="submit"]');
+      const messages = {
+        'lf-name': 'Tulis nama Anda.',
+        'lf-phone': 'Tulis nomor WhatsApp, contoh 0812 3456 7890.',
+        'lf-city': 'Tulis kota tempat Anda ingin membuka cabang.',
+        'lf-place-yes': 'Pilih salah satu: sudah atau belum punya tempat.'
+      };
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        let first = null;
+        Object.keys(messages).forEach((id) => {
+          const input = document.getElementById(id);
+          const help = document.getElementById(id + '-help');
+          const ok = input.checkValidity();
+          input.toggleAttribute('aria-invalid', !ok);
+          if (ok) { input.removeAttribute('aria-describedby'); help.textContent = ''; }
+          else { input.setAttribute('aria-describedby', help.id); help.textContent = messages[id]; first = first || input; }
+        });
+        if (first) { status.textContent = ''; first.focus(); return; }
+        if (!form.dataset.endpoint) {
+          status.textContent = 'Belum terkirim: formulir ini belum terhubung ke tim kemitraan.';
+          return;
+        }
+        submit.setAttribute('aria-busy', 'true');
+        submit.disabled = true;
+        status.textContent = 'Mengirim…';
+        fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
+          .then((r) => { status.textContent = r.ok ? 'Terkirim. Tim kemitraan akan menghubungi nomor yang Anda tulis.' : 'Gagal mengirim. Coba lagi sebentar lagi.'; })
+          .catch(() => { status.textContent = 'Gagal mengirim. Periksa koneksi Anda, lalu coba lagi.'; })
+          .finally(() => { submit.disabled = false; submit.removeAttribute('aria-busy'); });
+      });
+    })();
+
+    // One reveal, visible without script and under reduced motion.
+    (() => {
+      if (!('IntersectionObserver' in window)) { document.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('is-in')); return; }
+      const io = new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      }), { rootMargin: '0px 0px -10% 0px' });
+      document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+    })();
+  </script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
